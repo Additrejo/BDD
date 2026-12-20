@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Behave: Motor (todo)",
+   status   "name": "Behave: Motor (todo)",
       "type": "debugpy",
       "request": "launch",
       "module": "behave",
@@ -16,6 +16,14 @@
       "module": "behave",
       "args": ["-n", "Las RPM no superan el máximo"],
       "cwd": "${workspaceFolder}/gherkin-bdd-course/BDD_Basics/BDD_Motor",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Behave: Carrito (todo)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "behave",
+      "cwd": "${workspaceFolder}/gherkin-bdd-course/BDD_Basics/BDD_Carrito",
       "console": "integratedTerminal"
     }
   ]
